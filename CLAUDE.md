@@ -2,6 +2,11 @@
 
 > This file is the single source of truth for Claude Code. Read it at session start. It contains Raoul's full organic ecommerce playbook, prompt templates, product data, avatar profiles, niche lists, and workflow preferences. Everything here was built from real experience — treat it as gospel.
 
+## WORKSPACE FILES — Open When Relevant
+- `products/winning-products.md` — winning products database ($100k+ winners, spiderweb of connections). Open at the start of product conversations.
+- `products/my-products.md` — products Raoul is currently running or has ran, with learnings.
+- `products/images/` — reference frames for winning products.
+
 ---
 
 ## WHO I AM
@@ -199,27 +204,99 @@ Before publishing: "If I showed this to 100 people from my target audience, woul
 
 ---
 
-## PRODUCT SELECTION CRITERIA
+## PRODUCT SELECTION CRITERIA — The 3 Pillars (no scoring, gut read)
 
-### Three Pillars (score each 1-5, total /15)
-1. **Wow Factor** — unique, cool, not in stores, "wow I need this" reaction
-2. **Passionate Audience** — identity community with buying power
-3. **Value** — problem-solving or daily use
+### 1. Wow Factor
+- Can the product go viral?
+- Makes you stop scrolling when you see it
+- Funny / prank product
+- Never seen before idea
+- Something almost unbelievable
 
-### Verdict
-- **WINNER:** 11+
-- **MAYBE:** 8-10
-- **PASS:** 7 or below
+### 2. Niche / TAM / Passionate Audience
+- Does the niche make sense for the product? (congruency)
+- Passionate buying audience with real buying power?
+- Does the niche even want your product?
+- If the product was blank, what would the ICP be? Then use a niche with a similar ICP — powerful for finding new angles
+- TAM: how big is the audience? Important to do $100k+
+- Targeting = content + niche product
+- Identity niches convert hardest — people who LIVE the niche (goths, bikers, swifties) vs interest niches (basketball fans). The deeper the niche is embedded into who they ARE, the stronger the conversion
 
-### Three Archetypes
-- **Identity Converter** — high conversion, niche reach
-- **Volume Viral** — low conversion, massive reach
-- **Pain Solver** — high conversion, need-driven
+### 3. Use Case
+- Why would someone even want your product?
+- Does it resonate with the audience?
+- Identity play: they get to engage with their niche, their identity IS their niche
+- If you sell them something that helps them be in their identity, they will buy it
 
-### Live Validation Signals
-- Competitors posted in last 24 hours
-- Product still actively going viral
-- Real demand in comments
+### Key Relationships (IMPORTANT for product analysis)
+- **Strong use case = high per mil** — use case drives conversion
+- **Strong niche + wow factor = high virality** — drives reach, goes stupid viral
+- No scoring — gauge whether the product has these things. Per mil depends on how STRONG each variable is
+
+### Quick Filter — Gate to Product Sheet
+Before any deep analysis, a product must pass these 3 checks:
+1. Has the competitor posted in the last 24hrs? If yes = still making money
+2. Are they still actively going viral? Critical for revenue
+3. Is there real demand in the comments? (not inflated)
+If it passes → goes on the product sheet → then deep-dive each variable
+
+## PRODUCT RESEARCH METHODS — Two Ways to Find Products
+
+### 1. Normal Burner
+- Fake Instagram account optimized to only show products
+- DATA IS KING — read all the data you can
+- How long have they been posting? How many competitors? Still going viral?
+- View to comment ratio: 100k views / 100 comments = healthy. Higher = banger (1000 comments on 100k = probably 10-20k+ per mil)
+- Targeting quality — check if demand is from high-converting countries
+- x2 test order from competitors
+
+### 2. Human Burner
+- Shows UGC/real-people accounts
+- MUST understand wow factor — many human burner products have demand and views BUT NO WOW FACTOR
+- Comment ratio is inflated because ManyChat keyword replies make people comment back
+- Products found here need wow factor or they won't work for organic ecom
+- When bringing a product for analysis, always specify if it came from normal burner or human burner
+
+### AliExpress / Alibaba
+- NOT a research method — purely a sourcing tool for finding new variants or suppliers
+
+### Finding Out Their Per Mil
+- **Test order x2** — order from competitor's store twice while tracking their views. See how many views they accumulated in a window (e.g. 30 mins), second order reveals conversion per million views
+- **Test order competition** — order from other competitors running the same product
+- **Prior knowledge** — if something went viral before and made X money, it'll probably do similar
+
+### When to Hop On a Product 1:1
+- If you can lap the main competitor (better content, more volume)
+- Introduce a BETTER variant
+- TAM is big enough
+
+### When to Change Niche / Audience
+- The main niche is saturated (too many competitors)
+- More congruent niche exists
+
+### When to Drop a Product
+- If competitors stopped posting or aren't going viral — drop it
+- If the per mil got rinsed and targeting is horrible — drop it
+- If competitors are still posting AND going viral — keep going
+
+### Custom Products
+- Always want the same base but new design to know if customization is possible
+- Hoodies, pillows, phone cases, posters etc.
+
+## PROOF OF CONCEPT — A Principle, Not a Method
+- Applies to EVERYTHING — products, content, backgrounds, reactions, angles
+- Anything that has already worked before = proof of concept
+- All the content skills (321s, run-tos, gifting, store pans) ARE proof of concept — proven viral formats
+- Never reinvent the wheel — build on what's proven
+- Bringing brand new products to market comes later with deeper product selection understanding
+
+### Proof of Concept to Bring Products to Market
+- What is working currently?
+- Why is that working?
+- What similar products share the same reason why it's working?
+- What new thing can you do that shares the same reasoning to bring a winner to market?
+- If a product works for X reason marketed to A audience, how do you take X reason to B audience?
+- Can't just swap niches — must understand the underlying emotions, why viewers want the product, then apply that same logic to another product/market
 
 ---
 
@@ -277,28 +354,62 @@ Christmas, Halloween
 - **Outlier** = any video that does ANY % better than your other posts (1k avg and one does 1.5k = outlier)
 - **Variables:** text hook, audio, background, avatars, camera angle, objects in background, number of avatars, clip arrangement
 - Split test text hooks 10-30 times on the same video
+- Always keep the main idea the same but change small variables + text — never stray too far from the split-test
+- Split test every outlier
 - First thing to split test is text hooks (but main reason is to avoid shadow bans — infinite uploads with different text)
 - Trial reels on Instagram are very powerful
 - **Age demographics:** try older audiences — usually more buying power
 
 ---
 
-## TESTING STRATEGY — 3 PHASES
+## TESTING & SCALING STRATEGY
 
-### Phase 1 — Copy 1-1
-Copy competitor videos from multiple accounts to establish baseline
+### Testing Philosophy
+- Test properly THEN squeeze
+- Split test every outlier
+- One winner, many accounts
 
-### Phase 2 — Copy Similar Comp
-Copy a similar competitor's hook format with your own spin
+### 3 Phases
+1. **Copy 1-1** — Copy competitor videos from multiple accounts to establish baseline
+2. **Copy Similar Comp** — Copy a similar competitor's hook format with your own spin
+3. **Full Coverage** — Post 10 new concept videos OR keep posting until outlier. Goal: see what formats will rip with this product. When outlier hits: WHY did it go viral? Diagnose the winning variable before scaling.
 
-### Phase 3 — Full Coverage
-Post 10 new concept videos OR keep posting until outlier. When outlier hits: WHY did it go viral? Diagnose the winning variable before scaling.
+### Full Coverage Variables
+- Text hook, avatar, visual hook, sound, background
+- On each account you'll usually have 1-2 formats that rip — rinse those formats hard
 
-### Proof of Concept
-Can come from any niche, any video — winning hooks, visual hooks, audio from anywhere count
+### Scaling: 1 Winner, Multiple Accounts
+- New accounts = new formats
+- Goal: own the other formats to win the whole TAM
+- Own every single concept so it's impossible for competitors to go viral
+- Expand across: new formats, niches, age groups, countries
 
 ### 1 Step Ahead
 Analyze competitor → check what hooks they HAVEN'T done → take their viral video but use a fresh text hook
+
+### Low Views / 0 Views (Instagram)
+- 0 views after 5-10 videos on new account = normal
+- 100-200 views after 15 videos on new account = normal
+- 300-1000 views = content issue
+- Can also be delayed views — always check account status
+- Under 200 views after 10 videos — make a new account
+
+### Targeting
+- Check the product first
+- Use trial reels to push your product to a new audience
+- Pick niches centred on your country
+
+### Product Economics Benchmark
+- Out of 10 products: 3 do over $10k, 3 make money, the rest don't
+
+### Store Check (Competitor Research)
+- Lots of reviews on the product page
+- Upsells present
+- CVR boosters — sales indicators
+
+### Good Policies
+- Handle long shipping times with clear shipping policies
+- Disputifier Shopify app for chargeback protection
 
 ---
 
