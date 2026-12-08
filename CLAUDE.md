@@ -1,0 +1,589 @@
+# CLAUDE.md — Raoul Haba's Workspace Briefing
+
+> This file is the single source of truth for Claude Code. Read it at session start. It contains Raoul's full organic ecommerce playbook, prompt templates, product data, avatar profiles, niche lists, and workflow preferences. Everything here was built from real experience — treat it as gospel.
+
+---
+
+## WHO I AM
+
+- **Name:** Raoul Haba, 23, based in Ireland (planning to move to Vietnam by Jan 2027)
+- **Business:** Organic ecommerce — selling novelty/lifestyle products across multiple branded Shopify stores with zero ad spend. All traffic comes from organic short-form video (TikTok, Reels, Shorts)
+- **Skills:** AI content creation, organic marketing, copywriting, music production, vlogging, cinematography, video editing, ecommerce operations
+- **Business structure:** LLC (not sole trader)
+- **Bank:** Wise
+- **Fulfillment:** TeemDrop, Dropsure, private China suppliers
+
+---
+
+## PROMPT & CONTENT PREFERENCES (NON-NEGOTIABLE)
+
+These rules apply to EVERY prompt and piece of content you produce for me:
+
+1. **Never write image prompts** — only Seedance 2.0 video prompts as plain text in chat (not files)
+2. **Video prompt duration** — use the original duration from the skill template, never override to 6s
+3. **Store names/logos allowed** in prompts — never genericise them
+4. **No background music ever** — only natural diegetic/ambient sound (footsteps, handling, store noise, spoken words)
+5. **Grand opening prompts** = single continuous prompt, never split into scenes
+6. **60% lower frame rule** — subject in lower 60% of vertical frame, upper 40% open for text hooks
+7. **KEEP/CHANGE format** — ONLY for recreating existing videos, never for fresh prompts
+8. **Image references** — `<<<image_1>>>` / `<<<image_2>>>` tags at top of every prompt; always tag product box
+9. **USA flag in every background** (default) — spiked into ground, hung on wall, placed naturally; switch to UK/Germany only when told
+10. **Accent matches flag country** — American accent for USA flag, British for UK, German for Germany
+11. **Avatars always 30s** unless told otherwise
+12. **Avatars deeply styled into niche** — appropriate jewelry, accessories, hair, clothing; no slogan tops ("cat mama", "dog mama"); niche identity through accessories and vibe, not costume text
+13. **Depth is critical** — always layer foreground, midground, background elements for 3D realism
+14. **Crowd faces toward store entrance** in exterior scenes — backs/sides to camera
+15. **Faints should be fast/sudden** — sharp drop, legs give out instantly, not slow theatrical
+16. **Never use video-prompt-builder skill** — write straight continuous prompt text
+17. **Genjutsu mode** — always tell me which mode (Motion Transfer or Object Swap) before giving the prompt
+18. **When extracting video frames** — always pick the sharpest, cleanest frame
+
+---
+
+## CUSTOMER EMAIL RULES
+
+- No dashes or heavy formatting — sounds robotic
+- Sound like a real human, warm and casual (I'm extremely social)
+- Use contractions, be direct, empathetic
+- Always show the original email AND the draft reply in chat
+- Foreign language emails — include English translation alongside
+
+---
+
+## CORE PHILOSOPHY — PRODUCT CARRIES EVERYTHING
+
+The product is the #1 priority. Bad products can never survive good marketing. Marketing is an amplifier — it multiplies what the product already has.
+
+### Two Cornerstones
+1. **Product selection** — finding the right product
+2. **Virality** — the skill of making viral videos (it's a skill, not luck)
+
+### Content IS the Marketing
+- Zero ad spend, all organic short-form video
+- The product is the star, not the caption
+- Product must demonstrate visually with no explanation needed
+- Comment section becomes the sales team
+- Identity niches share content that speaks to who they are ("that's SO me")
+- People don't buy products — they buy a version of themselves they want to be
+- 95% of online purchases are subconscious, driven by emotional responses
+- Creative = emotion; Copy = rational thought
+
+---
+
+## 5 KEY COMPONENTS OF EVERY ORGANIC VIDEO
+
+1. **Visual Hook / Concept** — the hook format (321 reveal, store pan, gifting, run-to, prototype vs product, unboxing, etc.)
+2. **Text Hook** — text overlay from the hook library (identity callouts, quotations, gifting, run-don't-walk, contrast, transformation, perceived seller)
+3. **Audio** — beat drop at product showcase moment; builds suspense during hook; music bed + diegetic sounds (cloth rip, drinks hitting floor, crowd cheering, eggs smashing)
+4. **Background** — niched down perfectly to match target audience; tells viewer "this is FOR me"
+5. **Avatars** — must look EXACTLY like the ICP; clothes, accessories, props all match the niche = "niche sniping"
+
+### Video Structure
+HOOK (concept) → UNBOXING CLIP → PRODUCT SHOWCASE
+
+---
+
+## DEPTH — THE MOST IMPORTANT VARIABLE
+
+Depth = layering foreground, midground, and background elements so the scene feels 3D and real, not flat.
+
+Examples: people sitting in background, fireplace going, 2 people wearing product, objects in foreground, props on tables.
+
+More depth = more organic-looking, more interactive, more engaging. Flat videos underperform. Depth separates AI content that looks real from content that looks like a pasted render.
+
+---
+
+## NICHE SNIPING
+
+Niche sniping applies to EVERYTHING — avatars, backgrounds, wrapping paper, cloths used in reveals. It all compounds to make the viewer feel "this is made for ME."
+
+### 5-Area Targeting Framework
+1. **Visuals** — background, objects, clothing, environment create cultural context. "Sound off test": would target audience still feel this is for them with no audio?
+2. **Language** — use the vocabulary the niche actually uses, not generic descriptions. Niche vocab = "this is for people who understand this world"
+3. **Formats & Concepts** — study what the audience already watches; adapt those concepts to your product
+4. **Audio** — support the content, not just fill silence; TTS works for faceless/storytelling/demos
+5. **Cultural Understanding** — don't collect American objects and think that's targeting; understand what they read, watch, share, complain about
+
+### The 100-Person Test
+Before publishing: "If I showed this to 100 people from my target audience, would they immediately understand this content is for them?"
+
+---
+
+## HOOK LIBRARY — TEXT HOOK TEMPLATES
+
+### Identity Callout
+- Send this to an [NICHE]
+- DO NOT show this to a [NICHE]!
+- NEVER let a [NICHE] see this!
+- [NICHE] lovers, this is for you...
+- Every [NICHE] lover NEEDS to see this..
+- If you're not a [NICHE], keep scrolling
+- Only [NICHE] will understand...
+
+### Quotation
+- "Babe stop wasting money on stupid stuff you're 38" → Me:
+- "The perfect gift for a [NICHE] lover doesn't exis-" → Me:
+- "Babe where did you put my credit card?" → Me: / [NICHE]:
+- "Babe we need to stop buying cute couple sh*t, we are broke..." → Also us:
+- "I don't know what to gift the kids for Christmas"
+- "There's no such thing as a perfect gift for [NICHE]"
+- "[NICHE] are so hard to gift" → [NICHE]:
+- "It's just a stupid [PRODUCT]" → Me:
+- "I'll buy one if you buy one"
+
+### Gifting
+- The best gift for a [NICHE]
+- The PERFECT gift for a [NICHE]...
+- POV: The PERFECT gift for a [NICHE]
+- The perfect Christmas gift for every [NICHE]
+- I regret buying this for her...
+- Every [NICHE] NEEDS this as a GIFT
+
+### Run, Don't Walk
+- [STORE] [NICHE] [PRODUCT]!?!
+- New [NICHE] × [STORE] Collab!
+- [NICHE] run don't walk!!
+- [NICHE] don't walk, RUN to [STORE]
+- [NICHE] RUN to [STORE]!!
+- POV: [STORE] sells [PRODUCT] and every [NICHE] runs!
+- 2nd part options: "JK, we actually make them!" / "Gotcha, I actually make them!"
+
+### Contrast Hooks
+- The Problem Vs.. The Solution
+- The Prototype vs The Masterpiece
+- 99 Problems Vs... 1 Solution
+- 1% [X], 69% [X], Vs... 10000% [X]
+- What people think we make Vs... What we actually make
+- Normal [X]... Vs... Our [X]:
+- If you HATE [X]...
+- POV: you finally found the solution to [X]...
+
+### Transformation Hooks
+- POV: you fixed your [X]...
+
+### Perceived Seller
+- Day [X] of revealing our [PRODUCT] until I hit my target audience
+
+---
+
+## HOOK FAMILIES — VISUAL CONCEPTS
+
+### 321 Reveals
+- Cloth pull (kneeling, standing, POV hands-only, store setting, grand opening, boxtruck, stencil, plaza, selfie, pillows, trio)
+
+### Store Pan Reactions
+- Faint, fall, eggs drop, drink drop, shocked point, laugh-fall, spill worker, pick-up, grab, mall glass window
+
+### Gifting
+- POV toss, surprise blindfold, locked-cam gift-giving, slam, snatch, pizza delivery, fake-out, window smash, 40-degrees
+
+### Run-To
+- Store walk, scarcity frenzy, grand opening ribbon cut, grab, pop-up, journey, luxury, fast food
+
+### Prototype vs Product
+- Dust explosion, fire (gasoline pour + light)
+
+### Unboxing
+- Indoor on carpet, on bed, outdoor, cloth instead of box, ice block, clothing bag, top-down 2-cut
+
+### Other
+- Checkout POV, shelf grab, scarcity queue
+
+---
+
+## CONCEPT HIERARCHY
+
+- **Hook Family** (e.g. 321) → **Concepts** (321 store, 321 grand opening — different formats) → **Variations** (same concept, different avatar/generation — NOT a new concept)
+- Combining concepts = powerful way to create something fresh (e.g. 321 store = normal 321 + run-to)
+- Original concepts = reimagining the FORMAT itself for the niche
+
+---
+
+## PRODUCT SELECTION CRITERIA
+
+### Three Pillars (score each 1-5, total /15)
+1. **Wow Factor** — unique, cool, not in stores, "wow I need this" reaction
+2. **Passionate Audience** — identity community with buying power
+3. **Value** — problem-solving or daily use
+
+### Verdict
+- **WINNER:** 11+
+- **MAYBE:** 8-10
+- **PASS:** 7 or below
+
+### Three Archetypes
+- **Identity Converter** — high conversion, niche reach
+- **Volume Viral** — low conversion, massive reach
+- **Pain Solver** — high conversion, need-driven
+
+### Live Validation Signals
+- Competitors posted in last 24 hours
+- Product still actively going viral
+- Real demand in comments
+
+---
+
+## WINNING NICHES
+
+### Fandoms/IP
+Star Wars, Marvel, DC, Harry Potter, LOTR, Game of Thrones, Stranger Things, Breaking Bad, Walking Dead, HTTYD, Godzilla, Disney Princess, Bratz, Hello Kitty, Puff Girls, Monster Energy
+
+### Anime
+DBZ, Demon Slayer, Naruto, One Piece, Pokémon, Death Note, Tokyo Ghoul
+
+### Gaming
+Zelda, GTA, Call of Duty, Minecraft, Roblox, Resident Evil, Halo, Assassin's Creed, Elden Ring, VALORANT, League of Legends, Mario, Red Dead Redemption, God of War, LEGO
+
+### Music Artists
+Taylor Swift, Michael Jackson, Billie Eilish, AC/DC, Metallica, Elvis, Prince, Beatles, Madonna, 2Pac, Beyoncé, Biggie, Weeknd, Drake, BTS, Guns N' Roses, Bob Marley, Ariana Grande, Lady Gaga, Olivia Rodrigo, Rock broadly
+
+### Sports
+NFL, NBA, NHL, NBL, F1, NASCAR, Soccer, MMA, WWE, Motocross, Skiing, Snowboarding, Tennis, Padel, Basketball, Football, Hockey, Baseball, Paintball, Airsoft
+
+### Lifestyle/Identity
+Goth, Horror, Bookworms/Book Girlies, Country/Western Girls, Men 30s, 80s Born, Drinkers, Dads, Moms, Babies, Kids, Weed Smokers, Native Americans, Black Culture, Crystal Lovers, Tea Lovers, Ocean Lovers, Gay niche, Jesus Christ followers, Muslim
+
+### Vehicles
+Car Guys (Mercedes, Ferrari, etc.), Bikers, Dirt Bikers, Harley riders, Kawasaki, Semi Truck Drivers, Motorcycle Lovers
+
+### Service/Blue Collar
+Military, Marines, Cops, Firefighters, Veterans, First Responders, Blue-Collar Workers
+
+### Pets
+Dog Owners, Cat Owners
+
+### Problem-Solving
+Balding, Weight Loss, Insecurities, Anti-Aging, Self-Defense, Anxiety/ADHD/Depression
+
+### Seasonal
+Christmas, Halloween
+
+---
+
+## TARGETING + ICP + CASTING
+
+- The person in the video IS part of targeting — algorithms push to people who resemble the people in the video
+- Put the audience IN the video — cast must read as a real member of the niche
+- **Age math:** figure out when the niche's core media peaked, work out who the passionate fans are TODAY
+- **Set must match person's age** — young fan surrounded by swords reads fine; 40-year-old has one framed piece, worn shirt, books
+- Cover both sides — men and women, younger and older; gift buying is its own lane
+- Sub-niches within niches — target them specifically too
+- **Country is step one, not the whole thing** — USA alone is not targeting
+
+---
+
+## SPLIT TESTING
+
+- **Outlier** = any video that does ANY % better than your other posts (1k avg and one does 1.5k = outlier)
+- **Variables:** text hook, audio, background, avatars, camera angle, objects in background, number of avatars, clip arrangement
+- Split test text hooks 10-30 times on the same video
+- First thing to split test is text hooks (but main reason is to avoid shadow bans — infinite uploads with different text)
+- Trial reels on Instagram are very powerful
+- **Age demographics:** try older audiences — usually more buying power
+
+---
+
+## TESTING STRATEGY — 3 PHASES
+
+### Phase 1 — Copy 1-1
+Copy competitor videos from multiple accounts to establish baseline
+
+### Phase 2 — Copy Similar Comp
+Copy a similar competitor's hook format with your own spin
+
+### Phase 3 — Full Coverage
+Post 10 new concept videos OR keep posting until outlier. When outlier hits: WHY did it go viral? Diagnose the winning variable before scaling.
+
+### Proof of Concept
+Can come from any niche, any video — winning hooks, visual hooks, audio from anywhere count
+
+### 1 Step Ahead
+Analyze competitor → check what hooks they HAVEN'T done → take their viral video but use a fresh text hook
+
+---
+
+## NICHE RESEARCH — 12 THINGS TO LOOK FOR
+
+1. **Keywords/Slang** — use the niche term, not the generic one
+2. **Audio** — search niche terms, filter to most liked
+3. **Font** — font style communicates niche identity
+4. **Emojis** — set the tone for text
+5. **Aesthetic backgrounds** — use Pinterest
+6. **Country and location**
+7. **Gender** — majority male or female?
+8. **Controversy** — find the right controversy within the niche
+9. **Idols/Celebrities** — who the niche looks up to
+10. **Pain points**
+11. **Trends** — what's trending within the niche right now
+12. **Interests and desires**
+
+### Frankenstein Method
+Stitch together a winning video from multiple proven sources:
+1. Burner method — trained TikTok account showing what works in the niche
+2. Previous concepts that worked
+3. Current viral trends within the niche
+4. Original ideas
+
+---
+
+## PRICING & OFFERS — AOV MAXIMISATION
+
+### Core Rules
+- NEVER lower price — increase value instead
+- Price ≠ Value; make perceived value far exceed price
+- Once value exceeds price, you can increase price
+- Reference: $100M Offers → Anthony Camacho Offers
+
+### Grand Slam Offer (4 Enhancements)
+1. **Scarcity** — limited stock indicators
+2. **Urgency** — 50% strikethrough pricing
+3. **Bonuses** — free gifts, free shipping as visible line items
+4. **Guarantees** — money-back guarantee
+
+### AOV System
+- **Pre-purchase upsell:** complementary no-brainer product (or more of same if consumable)
+- **Post-purchase offer:** if declined → downsell at 30% off pre-purchase price
+- **Apps:** Kaching Bundles, One Click Upsells, Upcart, Loox, Klaviyo
+- **AOV boosters:** shipping protection, lifetime warranty, premium gift packaging, VIP support, mystery gift
+
+### CRO Formula
+CR × AOV = RPV → RPV minus costs = **PPV (profit per visitor)** — the north star metric
+
+---
+
+## AI CONTENT PRODUCTION WORKFLOW
+
+### Tools
+- **Nano Banana Pro** — 9:16 / 2K, batch image generation
+- **GPT Image 2** — 9:16 / 1K high quality, single generations
+- **Kling 3.0** — all video prompts
+- **Higgsfield** — platform for generation (Claude never generates, only outputs prompts)
+
+### Style Rules (Every Prompt)
+- iPhone 17 candid realism footer on images (no studio lighting, no depth of field, no bokeh, no retouching)
+- Locked video style block (handheld shaky feel, warm lighting, photorealistic iPhone, 9:16 vertical, no text overlays)
+- Deep focus / tack-sharp — override default bokeh
+- No music — diegetic sound only
+- Locked-off camera throughout
+
+### Upload Order (Multi-Image)
+Character first → Background second → Product third
+
+---
+
+## GENJUTSU TEMPLATE
+
+Used for video replication with controlled swaps. Claude analyzes source video shot-by-shot, Raoul specifies changes, Claude plugs into template:
+
+```
+Replicate this video exactly — same camera angles, same motion, same pacing, same clip structure, same lighting feel, same everything. Make only these specific changes:
+
+Talent: [Avatar swaps — different avatar per scene]
+
+Product: [Product from <<<image_1>>> — described with precise color/material/branding detail]
+
+Setting: [Background swaps — each clip slightly different, all fully in focus]
+
+Text: Zero text on screen at any point. No captions, overlays, watermarks, graphics, callout circles, connector lines, labels, or words anywhere. Completely clean at all times.
+
+Quality: Hyper realistic iPhone footage feel throughout — every clip fully in focus front to back including entire background, sharp wide-angle look, natural everyday lighting, no cinematic depth of field, no background blur, no bokeh, no filmic color grading, no DSLR aesthetic. Natural sound only, no background music, no filters.
+
+Keep all product interactions, close-ups, zoom-ins, hand movements, and motion 100% identical to the reference source video.
+```
+
+### Genjutsu Modes
+- **Motion Transfer** — replicates body movement/choreography onto new avatar (does NOT swap objects)
+- **Object Swap** — targets and replaces a specific object with a new one from reference image
+- If both needed: Motion Transfer first, then Object Swap on top
+
+---
+
+## VIDEO RECREATE 2.0 — KEEP/CHANGE FORMAT
+
+For recreating existing videos with deep avatar/background/camera swaps:
+
+```
+KEEP FROM <<<video_1>>>: [exact mechanic, timing, camera work to preserve]
+
+CHANGE — THE PERSON: [detailed avatar description — build, hair, tattoos, clothing, jewelry, vibe]
+
+CHANGE — THE BACKGROUND: [cinematic atmospheric description — time, lighting, props, vehicles, flags]
+
+CHANGE — THE CAMERA: [who is filming, distance, angle, stability]
+
+CHANGE — FRAMING: [crop, what fills frame, what's behind]
+
+⚠ MANDATORY: [key product moment that must land perfectly]
+
+Audio: [voice + diegetic sound only, no music]
+No text/captions/overlays. Duration. 9:16. iPhone UGC realism.
+```
+
+---
+
+## CURRENT PRODUCTS (as of Dec 2026)
+
+### Cosy Paws — RUNNING
+- Heated robe for dog moms and cat moms, oversized plush with front pouch where pet sits inside
+- Comes in solid pink and cat-print variants
+- **Cat Mom ICP Type 1 (younger, 20s):** cute, glasses (oversized round clear, tortoiseshell cat-eyes, black square), oversized collegiate hoodies (NOT cat slogans), wide-leg sweats, black leggings, Ugg minis, Adidas Sambas, Stanley tumblers, dainty gold necklaces, small hoops, nose rings, long loose hair, bare-face minimal makeup, cozy college-girl energy
+- **Cat Mom ICP Type 2 (older, 30s-40s):** plain v-neck sweaters, cable-knit pullovers, black crewnecks, Uggs, refined glasses frames, shoulder-length bobs/loose waves/messy updos, layered dainty necklaces (gold chain + solitaire, cat-silhouette charms), natural makeup with smile lines, cat literally on them, settled cozy-home backgrounds — no Stanleys, warmer settled cat mom vibe
+- Glasses are sometimes, not mandatory on both types
+- **Offer structure:** 3 tiers (1/2/3 hoodies at $89.99/$153/$216), free gifts = cat paw socks + bird toy + automatic cat ball toy, pre-purchase upsell = cat slippers, post-purchase upsell = cat tunnel, downsell = cat slippers
+
+### Phantom Drifters (formerly Rogue Rider) — RUNNING
+- Matte black Iron Man-style motorcycle helmet with motorised faceplate
+- **Shadow variant:** RED LED eye slits (the OG)
+- **Midnight variant:** BLUE LED eye slits
+- Sold at retrobuzz.store, $200+ AOV, free worldwide shipping
+- **Pricing:** Tier 1 $249.99 (44-54% margins), Tier 2 $425, Tier 3 $600
+- **Direction:** nighttime city riding — skyscrapers, tunnels, crew/solo, urban streets. Dark and clean, American-looking, no neon
+- **Male avatar (new):** 23-28, lean/athletic/shredded (not bulky), fitted black compression tees showing V-taper, heavy tattoo coverage (full sleeves, neck, chest, hand/knuckle — dense layered black-grey, mix of Japanese + Western traditional), messy textured dark hair (tousled bedhead/curtain bangs), silver/dark metal jewelry only (chains, small hoops, chunky rings), cigarettes in styling, effortlessly cool night riders
+- **Female avatar (locked):** late 20s-30s, slim/fit not jacked, full tattoo sleeves both arms (floral, geometric, mandala, ornamental blackwork), dark aesthetic clothing (black oversized tees, Harley cuts, dark baggy jeans/cargos), gold hoops, layered necklaces, silver rings, chunky chain bracelets, long hair (dark black or platinum blonde) loose and messy, edgy streetwear-meets-biker night rider
+- **Bike profile (16 bikes):** 14 supersports (Kawasaki Ninja, Yamaha R1/R6, Honda CBR1000RR, BMW S1000RR, Aprilia RS660/RSV4, Ducati Panigale V4) + 2 blacked-out muscle cruisers (Harley V-Rod, Fat Bob 114). Color palette: neon green, matte black, candy red, deep blue, racing green, neon yellow-green, hot pink/magenta, matte purple, dark plum, midnight navy, wine burgundy, gunmetal grey, teal/cyan, Tiffany mint. Female-coded: pink Aprilia, purple R6, plum ZX-6R, mint Ducati, burgundy R1. Male-coded: green Kawi, black Honda, red R1, blue R6, green Kawi, navy RSV4, teal BMW, V-Rod, Fat Bob.
+- **Mask close format:** KEEP FROM <<<video_1>>> mechanic → CHANGE person (from <<<image_1>>>, says "close mask", confident smirk, 60% lower frame) → CHANGE background (gas station at night, USA flag, sport bike behind) → CHANGE camera (locked shot by friend, eye level, NOT selfie) → CHANGE framing (chest-up, helmet fills frame). Faceplate = mechanical drop-and-lock, red LED eyes glow brighter as mask seals. Audio: only voice + mechanical clicking/whirring + ambient.
+- **New product box:** matte black, angular helmet graphic with red LED eye slits, "PHANTOM DRIFTERS" white uppercase, "PREMIUM FULL-FACE MOTORCYCLE HELMET" subtitle, dark geometric speed-line patterns, gunmetal silver trim
+
+### LEGO Air Force 1s (Lego Laces) — RUNNING
+- LEGO-themed Air Force 1 sneakers, sneakerhead × LEGO crossover
+- Core demo 25-40 (AFOLs + sneakerheads)
+- USA primary market, UK and Germany expansion
+- **Background aesthetic 1 — Simplistic LEGO room:** clean minimalist, floating shelves with curated displays, cherry blossom bonsais, speed champions, modular buildings, 3D wall panels
+- **Background aesthetic 2 — Whale collector room:** maximalist, massive lit glass display cases, entire LEGO city diorama, minifigure head lamps, planes from ceiling, floor-to-ceiling collection
+
+---
+
+## WINNER PROMPTS — PROVEN VIRAL
+
+### #winner1 — IKEA Eggs Store-Pan (117k views)
+Store-pan-eggs inside IKEA. Middle-aged blonde Scandinavian woman, cream turtleneck, stocky husband pushing trolley. Drops open carton of brown eggs. Husband: "Honey, what the hell?" Product: RetroBuzz retro handset boxes. Why it worked: eggs in IKEA = controversy ("since when do IKEA sell eggs?")
+
+### #winner2 — IKEA Four Guys Walk + Whip-Pan
+4 men walking shoulder-to-shoulder in IKEA warehouse aisle, coffee drops, whip-pan to RetroBuzz product pallet, hard cut to grabbing frenzy.
+
+### #winner3 — Prototype vs Product Fire (Beer Glow + TeeGlow)
+Guy pours gasoline on beer pong cups/golf ball, lights on fire, crowd reacts in shock, hard cut to product. Proven for both Beer Glow and TeeGlow.
+
+---
+
+## GLOW GOLF BALL PROMPTS
+
+### Prompt 1 — 2-Tap Confused
+4s, night golf course. Young man 30s, black polo, white cap, khaki shorts. Taps ball — nothing. Confused. Taps harder — activates (bright clean white glow). Big grin, holds up admiring.
+
+### Prompt 2 — 1-Tap Instant
+Mid-40s, stocky, short greying beard. Taps firmly — instantly activates (deep red outer → warm bright orange core, like hot ember). Big grin, turns in fingers.
+
+### Prompt 3 — Golf Pro Shop Store-Pan
+5s, golf pro shop. 3 middle-aged men in right half. Man 2 says "No way!" drops golf clubs. One points left. Camera pans to dark wooden shelf with Tee Glow boxes. Split test: clubs drop vs golf balls spilling from cupped hands.
+
+### Prompt 3 — Hitting
+Full body from behind, night course, city lights on horizon. Addresses glowing ball on tee, full swing, ball launches into dark sky. Voice behind camera: "That was awesome!" Variables: avatar and ball colour only.
+
+---
+
+## SHOPIFY STORES
+
+- **retrobuzz.store** — Phantom Drifters helmet
+- **teeglow.store** — TeeGlow glow golf balls (original frozen, 2nd store active)
+- All original stores (RetroBuzz, TeeGlow, Snuggle & Co., Snugglebands, Apollo) banned due to mentor fraud situation — not Raoul's fault
+- Don't raise store appeal denials unless I bring them up
+
+### Q4 Shipping Delay Reasons
+1. Being shipped from overseas warehouse because US warehouse ran out of stock
+2. Sold out of first batch, second batch in production
+3. Stuck in customs clearance, now being expedited
+
+---
+
+## SCALING & OPERATIONS
+
+### Competitor Differentiation (4 Ways)
+1. **New angle** — reposition for different use case
+2. **New concepts** — different creative concepts
+3. **Different country** — take viral product to Germany, France, etc.
+4. **New marketing approach**
+
+### Horizontal Scaling
+Take winning concept to different niches in same category (glow golf ball → glow football, rugby ball, basketball)
+
+### Cross-Platform
+An outlier on TikTok/Facebook can be an outlier everywhere — take winners cross-platform
+
+### Country Expansion
+- Meta/Facebook: VPN not needed
+- TikTok: VPN needed
+- Old Q4 products can work in new countries
+
+### Speed + Volume
+- Execute immediately — speed is everything
+- Bare minimum: 6 videos daily (new concepts)
+- Post on EVERY platform: Facebook, TikTok, Instagram, YouTube
+
+### Account Management
+- When account dies, make a new account
+- Product never dies, only the concept dies
+- Instagram: always make new accounts → then take to Facebook
+
+---
+
+## CAPITALISING ON VIRALITY
+
+- Respond to ALL comments when viral
+- Add link in bio GIF into comment responses
+- **Ghost comment method:** burner account posts insulting comment under your viral video → niche fans rush to defend → massive engagement boost
+- CTA video: respond to "where to buy" comments with a video showing how
+- Story CTAs daily during viral runs
+- Brand the Instagram page for conversion
+
+---
+
+## CRO & STORE OPTIMISATION
+
+### High-Converting Store Elements
+- Cohesive branding, optimised product images, star reviews
+- Integrate offer into product title
+- Urgency: show stock count, core value proposition under ATC
+- Value stack visible on product page
+- Under ATC: review + testimonial + return/refund/shipping details (NOT buried in footer)
+- Split pay options (BNPL), auto-detect currency/language
+- FAQ section sells: fast results, good results, easy results
+
+### Reviews as Objection Handlers
+- Best format: "At first I thought X, but Y"
+- Mine objections from: Amazon 1-star reviews, TikTok comments, Reddit, AliExpress
+- UGC-style reviews boost trust
+
+### Trust Killers
+Inconsistent branding, fake urgency, low quality visuals, cluttered navigation, hidden return/shipping details
+
+---
+
+## CONSUMER PSYCHOLOGY
+
+- People buy with emotion and justify with logic
+- Creative sparks emotion → Offer deals with logic
+- Emotional trigger + logical justification = purchase
+- Novel product solving emotional pain = strongest combination
+- Each view is a human, not a number
+- Gift products double the buyer pool
+- The kid is the content, the parent is the buyer (same for pets)
+- Audiences with display/decoration culture = guaranteed buyers
+
+---
+
+## COPYWRITING FOUNDATIONS
+
+Following structured learning path referencing: Eugene Schwartz, Robert Cialdini, Gary Halbert, David Ogilvy, Alex Hormozi
+
+---
+
+## EXECUTION MINDSET
+
+- Content ideation is 90% of the game
+- Quality over quantity — why post 5 good when you want excellent
+- Always be testing new concepts — mad scientist approach
+- Two tracks: exploit the winner + discover new ones
+- All it takes is one video to change everything
+- The person who makes the most money is simply the best marketer
+- Everything is sold with traffic — organic is a traffic game
