@@ -19,7 +19,7 @@
 
 These rules apply to EVERY prompt and piece of content you produce for me:
 
-1. **Never write image prompts** — only Seedance 2.0 video prompts as plain text in chat (not files)
+1. **Never write image prompts** — only Seedance 2.5 video prompts as plain text in chat (not files)
 2. **Video prompt duration** — use the original duration from the skill template, never override to 6s
 3. **Store names/logos allowed** in prompts — never genericise them
 4. **No background music ever** — only natural diegetic/ambient sound (footsteps, handling, store noise, spoken words)
@@ -423,7 +423,7 @@ No text/captions/overlays. Duration. 9:16. iPhone UGC realism.
 
 ## CURRENT PRODUCTS (as of Dec 2026)
 
-### Cosy Paws — RUNNING
+### Cosy Paws — DROPPED
 - Heated robe for dog moms and cat moms, oversized plush with front pouch where pet sits inside
 - Comes in solid pink and cat-print variants
 - **Cat Mom ICP Type 1 (younger, 20s):** cute, glasses (oversized round clear, tortoiseshell cat-eyes, black square), oversized collegiate hoodies (NOT cat slogans), wide-leg sweats, black leggings, Ugg minis, Adidas Sambas, Stanley tumblers, dainty gold necklaces, small hoops, nose rings, long loose hair, bare-face minimal makeup, cozy college-girl energy
@@ -431,7 +431,7 @@ No text/captions/overlays. Duration. 9:16. iPhone UGC realism.
 - Glasses are sometimes, not mandatory on both types
 - **Offer structure:** 3 tiers (1/2/3 hoodies at $89.99/$153/$216), free gifts = cat paw socks + bird toy + automatic cat ball toy, pre-purchase upsell = cat slippers, post-purchase upsell = cat tunnel, downsell = cat slippers
 
-### Phantom Drifters (formerly Rogue Rider) — RUNNING
+### Phantom Drifters (formerly Rogue Rider) — DROPPED
 - Matte black Iron Man-style motorcycle helmet with motorised faceplate
 - **Shadow variant:** RED LED eye slits (the OG)
 - **Midnight variant:** BLUE LED eye slits
@@ -444,25 +444,12 @@ No text/captions/overlays. Duration. 9:16. iPhone UGC realism.
 - **Mask close format:** KEEP FROM <<<video_1>>> mechanic → CHANGE person (from <<<image_1>>>, says "close mask", confident smirk, 60% lower frame) → CHANGE background (gas station at night, USA flag, sport bike behind) → CHANGE camera (locked shot by friend, eye level, NOT selfie) → CHANGE framing (chest-up, helmet fills frame). Faceplate = mechanical drop-and-lock, red LED eyes glow brighter as mask seals. Audio: only voice + mechanical clicking/whirring + ambient.
 - **New product box:** matte black, angular helmet graphic with red LED eye slits, "PHANTOM DRIFTERS" white uppercase, "PREMIUM FULL-FACE MOTORCYCLE HELMET" subtitle, dark geometric speed-line patterns, gunmetal silver trim
 
-### LEGO Air Force 1s (Lego Laces) — RUNNING
+### LEGO Air Force 1s (Lego Laces) — DROPPED
 - LEGO-themed Air Force 1 sneakers, sneakerhead × LEGO crossover
 - Core demo 25-40 (AFOLs + sneakerheads)
 - USA primary market, UK and Germany expansion
 - **Background aesthetic 1 — Simplistic LEGO room:** clean minimalist, floating shelves with curated displays, cherry blossom bonsais, speed champions, modular buildings, 3D wall panels
 - **Background aesthetic 2 — Whale collector room:** maximalist, massive lit glass display cases, entire LEGO city diorama, minifigure head lamps, planes from ceiling, floor-to-ceiling collection
-
----
-
-## WINNER PROMPTS — PROVEN VIRAL
-
-### #winner1 — IKEA Eggs Store-Pan (117k views)
-Store-pan-eggs inside IKEA. Middle-aged blonde Scandinavian woman, cream turtleneck, stocky husband pushing trolley. Drops open carton of brown eggs. Husband: "Honey, what the hell?" Product: RetroBuzz retro handset boxes. Why it worked: eggs in IKEA = controversy ("since when do IKEA sell eggs?")
-
-### #winner2 — IKEA Four Guys Walk + Whip-Pan
-4 men walking shoulder-to-shoulder in IKEA warehouse aisle, coffee drops, whip-pan to RetroBuzz product pallet, hard cut to grabbing frenzy.
-
-### #winner3 — Prototype vs Product Fire (Beer Glow + TeeGlow)
-Guy pours gasoline on beer pong cups/golf ball, lights on fire, crowd reacts in shock, hard cut to product. Proven for both Beer Glow and TeeGlow.
 
 ---
 
