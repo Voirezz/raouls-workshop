@@ -685,3 +685,52 @@ Following structured learning path referencing: Eugene Schwartz, Robert Cialdini
 - All it takes is one video to change everything
 - The person who makes the most money is simply the best marketer
 - Everything is sold with traffic — organic is a traffic game
+
+---
+
+## NEW PRODUCT WORKFLOW — 6 Steps from Product to Content
+
+When Raoul says "I'm running a new product," follow this workflow in order. Everything happens in one chat per product.
+
+### Step 1 — Product + Niche
+- Raoul gives the product. Either tells the niche directly, asks for help finding angles, or wants to explore different use cases
+- Finding angles = strip the product to its base ICP, then find similar ICPs in different audiences (e.g. flame torch: cool dads → gardeners killing weeds)
+- This is proof of concept and audience pivoting in action
+
+### Step 2 — Targeting Breakdown
+- Run `/targeting-breakdown` skill
+- Maps out: age math, gender split, casting notes, set matching, sub-niches, gift lane, country targeting, split test recommendations
+- Purpose: deep understanding of the niche before making any content
+
+### Step 3 — Avatar Building
+- Raoul provides reference images (sometimes now, sometimes later)
+- Lock in male and female avatars based on the ICP from the targeting breakdown
+- Full descriptions: clothing, accessories, hair, tattoos, jewelry, vibe — everything that makes them read as a real member of the niche
+
+### Step 4 — Product Box
+- Run `/product-box-generator` skill
+- Nano Banana Pro, 9:16, 2K
+- Generate variations, Raoul picks the master product box
+- This becomes the reference image used in video prompts
+
+### Step 5 — Brand Name + Logo
+- Decide the store name
+- Write a Nano Banana Pro prompt for a logo image that matches the brand/niche vibe
+- Raoul generates it himself on Higgsfield
+
+### Step 6 — Content Creation
+- Start making content using the hook skills
+- Generate video prompts, split test text hooks, try different concepts
+- All within the same chat to keep full context
+
+---
+
+## SPIDERWEB EFFECT — Product Connections
+
+The winning products database (`products/winning-products.md`) tracks $100k+ winners and maps the spiderweb of connections between them. The core idea:
+
+- Every winning product connects to others through shared mechanics, emotions, or audience pivots
+- Understanding WHY a product works lets you find new products that share the same reasoning
+- When pivoting a mechanic to a new audience, adapt the use case to match the audience's natural behavior (kids shoot → cats chase mice → dogs chase gophers → toddlers step and stomp)
+- NO SHIP products are saved to understand why they went viral, never to run — always run legitimate shippable products only
+- The more products in the database, the more connections visible, the better the product selection advice
